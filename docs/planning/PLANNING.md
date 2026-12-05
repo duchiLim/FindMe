@@ -31,13 +31,17 @@
     - 보호소 위치 및 연락처 데이터
     - 실시간 공고 상태 업데이트 반영
 
-## 5. 기술 스택 (예정)
-- **Architecture**: Clean Architecture (Domain, Data, Presentation)
+## 5. 기술 스택
+
+Kotlin, Clean Architecture, Jetpack Compose, Material 3, Navigation Compose, Hilt, KSP, Coroutines, Flow, ViewModel, Retrofit, OkHttp, Kotlinx Serialization, Room, DataStore, Coil
+
+- **Architecture**: Clean Architecture. `domain`, `data`, `presentation`, `app`
 - **Language**: Kotlin
-- **UI**: Jetpack Compose, Navigation Compose
-- **Network**: Retrofit2 (공공데이터 API 연동)
-- **DI**: Hilt
-- **Local DB**: Room (최근 본 동물, 관심 동물 저장)
+- **UI**: Jetpack Compose, Material 3, Navigation Compose, Coil
+- **DI**: Hilt, KSP
+- **Async**: Coroutines, Flow
+- **Network**: Retrofit 2, OkHttp, Kotlinx Serialization. 공공데이터 유기동물 조회 API
+- **Local**: Room(관심 동물, 최근 본 동물), DataStore(목록 보기 설정)
 
 ## 6. 하단 탭 구조 (Navigation)
 

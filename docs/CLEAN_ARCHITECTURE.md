@@ -289,14 +289,14 @@ FindMeApplication (@HiltAndroidApp)
 
 ## 7. 기술 스택 (레이어별)
 
-| 레이어 | 현재 | 예정 |
-|--------|------|------|
-| **UI** | Jetpack Compose, Material3 | Navigation Compose |
-| **DI** | Hilt, KSP | — |
-| **Domain** | 순수 Kotlin | — |
-| **Network** | — | Retrofit2, OkHttp |
-| **Local** | — | Room |
-| **Async** | Kotlin Coroutines | Flow |
+| 레이어 | 적용 |
+|--------|------|
+| **UI** | Jetpack Compose, Material 3, Navigation Compose, Coil, ViewModel |
+| **DI** | Hilt, KSP. Domain 유스케이스는 `javax.inject` |
+| **Domain** | 순수 Kotlin, Coroutines, Flow |
+| **Network** | Retrofit 2, OkHttp, Kotlinx Serialization |
+| **Local** | Room, DataStore |
+| **Async** | Coroutines, Flow, StateFlow |
 
 ---
 
